@@ -1,0 +1,75 @@
+from app.models.documents_ai import (
+    AiAnalysis,
+    DocumentChunk,
+    DocumentFinding,
+    ProposalDraft,
+)
+from app.models.intelligence import (
+    Favorite,
+    FinancialEstimate,
+    Keyword,
+    KeywordCategory,
+    KeywordExclusion,
+    OpportunityEvidence,
+    OpportunityScore,
+    PersonalNote,
+    SavedSearch,
+    UserFeedback,
+)
+from app.models.market import PurchaseOrder, PurchaseOrderItem, ResaleQuote, Supplier
+from app.models.opportunity import (
+    Buyer,
+    Opportunity,
+    OpportunityDocument,
+    OpportunityItem,
+    OpportunityVersion,
+)
+from app.models.profile import (
+    AppSetting,
+    GeographicPreference,
+    TaxActivity,
+    UserProfile,
+    UserResource,
+    UserSkill,
+)
+from app.models.sync import ApiUsage, SyncCheckpoint, SyncRun
+from app.models.tracking import Notification, Submission, SubmissionHistory, TaskItem
+
+__all__ = [
+    "AiAnalysis",
+    "AppSetting",
+    "ApiUsage",
+    "Buyer",
+    "DocumentChunk",
+    "DocumentFinding",
+    "Favorite",
+    "FinancialEstimate",
+    "GeographicPreference",
+    "Keyword",
+    "KeywordCategory",
+    "KeywordExclusion",
+    "Notification",
+    "Opportunity",
+    "OpportunityDocument",
+    "OpportunityEvidence",
+    "OpportunityItem",
+    "OpportunityScore",
+    "OpportunityVersion",
+    "PersonalNote",
+    "ProposalDraft",
+    "PurchaseOrder",
+    "PurchaseOrderItem",
+    "ResaleQuote",
+    "SavedSearch",
+    "Submission",
+    "SubmissionHistory",
+    "Supplier",
+    "SyncCheckpoint",
+    "SyncRun",
+    "TaskItem",
+    "TaxActivity",
+    "UserFeedback",
+    "UserProfile",
+    "UserResource",
+    "UserSkill",
+]

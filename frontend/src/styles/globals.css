@@ -1,0 +1,60 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: 246 248 252; /* #F6F8FC */
+  --bg-surface: 255 255 255; /* #FFFFFF */
+  --border-subtle: 226 232 240; /* #E2E8F0 */
+  --text-primary: 15 23 42; /* #0F172A */
+  --text-secondary: 100 116 139; /* #64748B */
+  --accent-primary: 37 99 235; /* #2563EB */
+  --status-green: 22 163 74; /* #16A34A */
+  --status-amber: 217 119 6; /* #D97706 */
+  --status-red: 220 38 38; /* #DC2626 */
+}
+
+.dark {
+  --bg-canvas: 11 17 32; /* #0B1120 */
+  --bg-surface: 17 24 39; /* #111827 */
+  --border-subtle: 38 50 68; /* #263244 */
+  --text-primary: 241 245 249;
+  --text-secondary: 148 163 184;
+}
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    @apply bg-canvas text-ink transition-colors duration-150;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(37 99 235);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

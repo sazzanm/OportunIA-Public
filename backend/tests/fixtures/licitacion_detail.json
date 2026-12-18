@@ -1,0 +1,50 @@
+{
+  "Cantidad": 1,
+  "FechaCreacion": "2026-12-17T12:00:00",
+  "Version": "v1",
+  "Listado": [
+    {
+      "CodigoExterno": "2214-45-L126",
+      "Nombre": "Servicio de automatización de reportes en Python y SQL",
+      "CodigoEstado": 5,
+      "Estado": "Publicada",
+      "Descripcion": "Automatización de flujos de reportería financiera municipal",
+      "Tipo": "L1",
+      "Moneda": "CLP",
+      "VisibilidadMonto": 1,
+      "MontoEstimado": 3200000,
+      "Estimacion": 1,
+      "Modalidad": 1,
+      "Comprador": {
+        "CodigoOrganismo": "7112",
+        "NombreOrganismo": "Ilustre Municipalidad de Rancagua",
+        "RutUnidad": "69.080.200-K",
+        "CodigoUnidad": "3120",
+        "NombreUnidad": "Departamento de Informática",
+        "DireccionUnidad": "Plaza de los Héroes 445",
+        "ComunaUnidad": "Rancagua",
+        "RegionUnidad": "Región del Libertador Bernardo O'Higgins"
+      },
+      "Fechas": {
+        "FechaCreacion": "2026-12-15T10:00:00",
+        "FechaPublicacion": "2026-12-16T09:00:00",
+        "FechaCierre": "2026-12-23T15:00:00"
+      },
+      "Items": {
+        "Cantidad": 1,
+        "Listado": [
+          {
+            "Correlativo": 1,
+            "CodigoProducto": 81111500,
+            "CodigoCategoria": "81111500",
+            "Categoria": "Servicios de ingeniería de software",
+            "NombreProducto": "Servicio de desarrollo y automatización",
+            "Descripcion": "Integración de datos y tablero",
+            "UnidadMedida": "Servicio",
+            "Cantidad": 1
+          }
+        ]
+      }
+    }
+  ]
+}

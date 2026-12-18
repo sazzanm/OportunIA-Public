@@ -1,0 +1,67 @@
+{
+  "success": "OK",
+  "trace": null,
+  "payload": {
+    "codigo": "1057539-228-COT26",
+    "nombre": "Desarrollo sitio web institucional responsivo",
+    "descripcion": "Se requiere desarrollo de portal institucional en tecnologías web modernas, modalidad 100% remota.",
+    "estado": {
+      "id_estado": 5,
+      "codigo": "publicada",
+      "glosa": "Publicada"
+    },
+    "convocatoria": {
+      "estado_convocatoria": 2,
+      "descripcion": "Segundo llamado",
+      "fecha_cierre_primer_llamado": "2026-12-15T18:00:00Z",
+      "fecha_cierre_segundo_llamado": "2026-12-20T18:00:00Z"
+    },
+    "fechas": {
+      "fecha_publicacion": "2026-12-16T14:00:00Z",
+      "fecha_cierre": "2026-12-20T18:00:00Z",
+      "fecha_ultimo_cambio": "2026-12-16T15:00:00Z",
+      "fecha_cancelacion": null
+    },
+    "entrega": {
+      "direccion_entrega": "Modalidad remota",
+      "plazo_entrega_dias": 30
+    },
+    "documentos": [
+      {
+        "id": "11111111-1111-1111-1111-111111111111",
+        "nombre": "terminos_referencia_web.pdf"
+      }
+    ],
+    "presupuesto": {
+      "tipo_presupuesto": "Disponible",
+      "moneda": "CLP",
+      "presupuesto_estimado": 1500000,
+      "monto_disponible": 1500000,
+      "monto_disponible_clp": 1500000
+    },
+    "orden_compra": {
+      "id_orden_compra": 987654,
+      "id_oc": 987654,
+      "codigo_orden_compra": null,
+      "estado_orden_compra": null
+    },
+    "institucion": {
+      "organismo_comprador": "Ilustre Municipalidad de Rancagua",
+      "rut": "69.080.500-1",
+      "unidad_compra": "Secplac",
+      "region": 6,
+      "nombre_region": "O'Higgins"
+    },
+    "productos_solicitados": [
+      {
+        "codigo_producto": 81112103,
+        "nombre": "Desarrollo de portal web institucional",
+        "descripcion": "Diseño, desarrollo y puesta en marcha",
+        "cantidad": 1,
+        "unidad_medida": "EA"
+      }
+    ],
+    "proveedores_cotizando": []
+  },
+  "errors": null
+}

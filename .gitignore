@@ -1,0 +1,45 @@
+# Entorno local y secretos
+.env
+.env.*
+!.env.example
+
+# Datos locales, respaldos y logs
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite*
+backups/*
+!backups/.gitkeep
+logs/*
+!logs/.gitkeep
+!data/.gitkeep
+
+# Python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local documents and generated files
+/data/*
+!/data/.gitkeep
+*.tsbuildinfo
+frontend/test-results/
+frontend/playwright-report/
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
